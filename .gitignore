@@ -1,0 +1,5 @@
+node_modules/
+redis_data/
+mongodb_data/
+.env
+.DS_Store
